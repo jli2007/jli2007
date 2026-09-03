@@ -1,7 +1,7 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=JLi2007.JLi2007" />
 
-<div align="center"; style="display: flex; flex-direction: column; align-items: flex-start;">
-       <img src="https://jame.li/profile.webp" alt="profile"/>
-       <br/> 
-      <div><a href="https://jame.li/" target="blank"> website</a> • <a href="https://x.com/_jamesli" target="blank"> twitter</a> • <a href="https://www.linkedin.com/in/james-siyuan-li/" target="blank"> linkedin</a></div>
-</div>
+
+james siyuan li
+
+<div><a href="https://jame.li/" target="blank"> website</a> • <a href="https://x.com/_jamesli" target="blank"> twitter</a> • <a href="https://www.linkedin.com/in/james-siyuan-li/" target="blank"> linkedin</a></div>
+
