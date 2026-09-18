@@ -3,7 +3,7 @@
 
 james siyuan li
 
-i study cs at uwaterloo. i previously worked on the <a href="https://www.getaleph.com/platform/ai/agent">aleph agent</a> where i shipped mcp tools
+i study cs at uwaterloo. i previously shipped customer-facing mcp tools on the <a href="https://www.getaleph.com/platform/ai/agent">aleph agent</a>
 
 <div><a href="https://jame.li/"> website</a> • <a href="https://x.com/_jamesli"> twitter</a> • <a href="https://www.linkedin.com/in/jamessli/"> linkedin</a></div>
 
